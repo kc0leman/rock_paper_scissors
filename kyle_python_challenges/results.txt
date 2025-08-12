@@ -1,0 +1,6 @@
+practice: 1
+text: 1
+file: 1
+level: 1
+bonus: 1
+challenges: 1
